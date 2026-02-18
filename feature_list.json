@@ -71,7 +71,7 @@
         "Display logo in UI",
         "Verify file upload works"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "workspace-003",
@@ -85,7 +85,7 @@
         "Import holidays from API",
         "Verify holiday calculations"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "leave-001",
