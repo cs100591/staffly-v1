@@ -323,7 +323,7 @@
         "Handle webhook events",
         "Verify payment processing"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "billing-002",
@@ -337,7 +337,7 @@
         "Create billing UI",
         "Verify feature gating"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "billing-003",
@@ -351,7 +351,7 @@
         "Handle limit exceeded",
         "Verify enforcement works"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "pdf-001",
@@ -365,7 +365,7 @@
         "Generate PDF files",
         "Verify PDF output"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "pdf-002",
