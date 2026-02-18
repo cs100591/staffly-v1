@@ -169,7 +169,7 @@
         "Write unit tests",
         "Verify reset calculations"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "attendance-001",
@@ -183,7 +183,7 @@
         "Handle same-day restrictions",
         "Verify time recording works"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "attendance-002",
