@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:staffly_v1/config/theme.dart';
 import 'package:staffly_v1/shared/widgets/widgets.dart';
+import 'package:staffly_v1/modules/leave/presentation/pages/leave_application_page.dart';
+import 'package:staffly_v1/modules/attendance/presentation/pages/attendance_page.dart';
+import 'package:staffly_v1/modules/expense/presentation/pages/expense_submission_page.dart';
 
 class DashboardPage extends ConsumerWidget {
   const DashboardPage({super.key});
@@ -147,7 +151,10 @@ class DashboardPage extends ConsumerWidget {
             label: 'Check In',
             icon: Icons.login,
             onTap: () {
-              // TODO: Navigate to attendance
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const AttendancePage()),
+              );
             },
           ),
         ),
@@ -157,7 +164,12 @@ class DashboardPage extends ConsumerWidget {
             label: 'Apply Leave',
             icon: Icons.beach_access,
             onTap: () {
-              // TODO: Navigate to leave application
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const LeaveApplicationPage(),
+                ),
+              );
             },
           ),
         ),
@@ -167,7 +179,12 @@ class DashboardPage extends ConsumerWidget {
             label: 'Submit Expense',
             icon: Icons.receipt,
             onTap: () {
-              // TODO: Navigate to expense
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const ExpenseSubmissionPage(),
+                ),
+              );
             },
           ),
         ),
