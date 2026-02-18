@@ -57,7 +57,7 @@
         "Handle workspace settings",
         "Verify workspace isolation"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "workspace-002",
@@ -71,7 +71,7 @@
         "Display logo in UI",
         "Verify file upload works"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "workspace-003",
