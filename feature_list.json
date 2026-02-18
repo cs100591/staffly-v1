@@ -99,7 +99,7 @@
         "Create policy UI",
         "Verify policy storage"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "leave-002",
@@ -113,7 +113,7 @@
         "Create transaction history UI",
         "Verify all transactions logged"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "leave-003",
@@ -127,7 +127,7 @@
         "Write unit tests for calculator",
         "Verify calculations with edge cases"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "leave-004",
@@ -141,7 +141,7 @@
         "Submit to approval workflow",
         "Verify leave application flow"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "leave-005",
@@ -155,7 +155,7 @@
         "Create balance UI",
         "Verify snapshot accuracy"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "leave-006",
@@ -169,7 +169,7 @@
         "Write unit tests",
         "Verify reset calculations"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "attendance-001",
