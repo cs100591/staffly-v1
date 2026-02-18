@@ -323,7 +323,7 @@
         "Handle webhook events",
         "Verify payment processing"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "billing-002",
@@ -450,7 +450,7 @@
         "Opening balance step",
         "Verify complete flow works"
       ],
-      "status": "in_progress"
+      "status": "completed"
     }
   ]
 }
