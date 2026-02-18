@@ -1,0 +1,456 @@
+{
+  "project": "Staffly V1",
+  "description": "Modular HR SaaS platform with Leave, Attendance, and Expense management",
+  "features": [
+    {
+      "id": "auth-001",
+      "category": "auth",
+      "priority": 1,
+      "description": "User registration with email and password",
+      "steps": [
+        "Create registration form UI",
+        "Implement email validation",
+        "Hash password with bcrypt",
+        "Store user in database",
+        "Send verification email",
+        "Verify user can register successfully"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "auth-002",
+      "category": "auth",
+      "priority": 1,
+      "description": "User login with JWT token generation",
+      "steps": [
+        "Create login form UI",
+        "Validate credentials",
+        "Generate JWT access and refresh tokens",
+        "Store tokens securely",
+        "Verify successful login flow"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "auth-003",
+      "category": "auth",
+      "priority": 1,
+      "description": "Role-based access control (RBAC)",
+      "steps": [
+        "Define roles: admin, manager, employee",
+        "Create role middleware",
+        "Implement permission checks",
+        "Add role assignment UI",
+        "Verify role restrictions work"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workspace-001",
+      "category": "workspace",
+      "priority": 1,
+      "description": "Workspace creation and management",
+      "steps": [
+        "Create workspace model",
+        "Implement workspace CRUD API",
+        "Create workspace UI",
+        "Handle workspace settings",
+        "Verify workspace isolation"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workspace-002",
+      "category": "workspace",
+      "priority": 2,
+      "description": "Company info and logo upload",
+      "steps": [
+        "Create company profile form",
+        "Implement logo upload with validation",
+        "Store logo in cloud storage",
+        "Display logo in UI",
+        "Verify file upload works"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workspace-003",
+      "category": "workspace",
+      "priority": 2,
+      "description": "Public holiday storage and management",
+      "steps": [
+        "Create holiday model",
+        "Implement holiday CRUD",
+        "Create holiday calendar UI",
+        "Import holidays from API",
+        "Verify holiday calculations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-001",
+      "category": "leave",
+      "priority": 1,
+      "description": "LeavePolicy model and creation",
+      "steps": [
+        "Define LeavePolicy entity",
+        "Create policy repository",
+        "Implement policy CRUD API",
+        "Create policy UI",
+        "Verify policy storage"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-002",
+      "category": "leave",
+      "priority": 1,
+      "description": "LeaveTransaction model for audit trail",
+      "steps": [
+        "Define LeaveTransaction entity",
+        "Create transaction repository",
+        "Implement transaction logging",
+        "Create transaction history UI",
+        "Verify all transactions logged"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-003",
+      "category": "leave",
+      "priority": 1,
+      "description": "Accrual calculator with monthly accrual",
+      "steps": [
+        "Create LeaveCalculator domain service",
+        "Implement monthly accrual logic",
+        "Handle different accrual types",
+        "Write unit tests for calculator",
+        "Verify calculations with edge cases"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-004",
+      "category": "leave",
+      "priority": 1,
+      "description": "Leave application with half-day support",
+      "steps": [
+        "Create leave application form",
+        "Implement half-day toggle",
+        "Validate leave balance",
+        "Submit to approval workflow",
+        "Verify leave application flow"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-005",
+      "category": "leave",
+      "priority": 2,
+      "description": "Balance snapshot generator",
+      "steps": [
+        "Create snapshot service",
+        "Implement balance calculation",
+        "Store snapshots with timestamps",
+        "Create balance UI",
+        "Verify snapshot accuracy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "leave-006",
+      "category": "leave",
+      "priority": 2,
+      "description": "Carry forward logic for yearly reset",
+      "steps": [
+        "Create CarryForwardCalculator",
+        "Implement yearly reset logic",
+        "Handle carry forward limits",
+        "Write unit tests",
+        "Verify reset calculations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "attendance-001",
+      "category": "attendance",
+      "priority": 1,
+      "description": "Check-in and check-out functionality",
+      "steps": [
+        "Create check-in/out UI",
+        "Record timestamp with timezone",
+        "Store in database",
+        "Handle same-day restrictions",
+        "Verify time recording works"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "attendance-002",
+      "category": "attendance",
+      "priority": 1,
+      "description": "Working hour calculation",
+      "steps": [
+        "Create AttendanceCalculator",
+        "Calculate hours from check-in/out",
+        "Handle break time deductions",
+        "Write unit tests",
+        "Verify hour calculations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "attendance-003",
+      "category": "attendance",
+      "priority": 1,
+      "description": "OT calculation with full hour rounding",
+      "steps": [
+        "Create OvertimeCalculator",
+        "Implement full hour rounding rule",
+        "Calculate OT hours",
+        "Write unit tests",
+        "Verify OT calculations"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "attendance-004",
+      "category": "attendance",
+      "priority": 2,
+      "description": "Rest day and holiday detection",
+      "steps": [
+        "Implement workday checker",
+        "Integrate with holiday module",
+        "Handle different work schedules",
+        "Write unit tests",
+        "Verify day detection"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "attendance-005",
+      "category": "attendance",
+      "priority": 2,
+      "description": "Attendance adjustment request",
+      "steps": [
+        "Create adjustment form",
+        "Submit to approval workflow",
+        "Handle approval/rejection",
+        "Update attendance records",
+        "Verify adjustment flow"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "approval-001",
+      "category": "approval",
+      "priority": 1,
+      "description": "Generic approval engine",
+      "steps": [
+        "Create ApprovalRequest model",
+        "Implement approval workflow",
+        "Create approval UI",
+        "Handle approve/reject actions",
+        "Verify generic approval works"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "approval-002",
+      "category": "approval",
+      "priority": 1,
+      "description": "Integration with Leave module",
+      "steps": [
+        "Connect leave to approval engine",
+        "Handle leave approval status",
+        "Update leave balance on approval",
+        "Create approval UI for leaves",
+        "Verify leave approval flow"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "approval-003",
+      "category": "approval",
+      "priority": 2,
+      "description": "Integration with Attendance and Expense",
+      "steps": [
+        "Connect OT to approval engine",
+        "Connect attendance edit to approval",
+        "Connect expense to approval",
+        "Create unified approval UI",
+        "Verify all integrations work"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "expense-001",
+      "category": "expense",
+      "priority": 2,
+      "description": "Expense submission form",
+      "steps": [
+        "Create expense form UI",
+        "Handle expense categories",
+        "Validate expense amounts",
+        "Submit to approval",
+        "Verify submission works"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "expense-002",
+      "category": "expense",
+      "priority": 2,
+      "description": "Receipt upload and storage",
+      "steps": [
+        "Implement receipt upload",
+        "Validate file types and size",
+        "Store in cloud storage",
+        "Display receipt thumbnails",
+        "Verify upload flow"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "billing-001",
+      "category": "billing",
+      "priority": 2,
+      "description": "Stripe integration for payments",
+      "steps": [
+        "Set up Stripe SDK",
+        "Create subscription plans",
+        "Implement payment flow",
+        "Handle webhook events",
+        "Verify payment processing"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "billing-002",
+      "category": "billing",
+      "priority": 2,
+      "description": "Plan validation and feature gating",
+      "steps": [
+        "Create plan checker",
+        "Implement feature flags",
+        "Check limits before actions",
+        "Create billing UI",
+        "Verify feature gating"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "billing-003",
+      "category": "billing",
+      "priority": 2,
+      "description": "Employee limit enforcement",
+      "steps": [
+        "Count employees per workspace",
+        "Check limit before adding",
+        "Show upgrade prompts",
+        "Handle limit exceeded",
+        "Verify enforcement works"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pdf-001",
+      "category": "pdf",
+      "priority": 3,
+      "description": "Official form rendering",
+      "steps": [
+        "Set up PDF generation library",
+        "Create form templates",
+        "Implement data binding",
+        "Generate PDF files",
+        "Verify PDF output"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pdf-002",
+      "category": "pdf",
+      "priority": 3,
+      "description": "Signature hashing for verification",
+      "steps": [
+        "Implement signature generation",
+        "Create hash verification",
+        "Add signature to PDFs",
+        "Create verification endpoint",
+        "Verify signatures work"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "verification-001",
+      "category": "verification",
+      "priority": 3,
+      "description": "Verification code generation",
+      "steps": [
+        "Create code generator",
+        "Implement hash creation",
+        "Store verification data",
+        "Create public verification endpoint",
+        "Verify codes work"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dashboard-001",
+      "category": "dashboard",
+      "priority": 1,
+      "description": "Dashboard with pending approvals",
+      "steps": [
+        "Create dashboard layout",
+        "Show pending approval count",
+        "List pending approvals",
+        "Add quick action buttons",
+        "Verify data displays correctly"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dashboard-002",
+      "category": "dashboard",
+      "priority": 1,
+      "description": "Today's attendance summary",
+      "steps": [
+        "Query today's attendance",
+        "Show checked-in employees",
+        "Display attendance statistics",
+        "Create attendance widget",
+        "Verify data accuracy"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dashboard-003",
+      "category": "dashboard",
+      "priority": 1,
+      "description": "Upcoming leave widget",
+      "steps": [
+        "Query upcoming approved leaves",
+        "Display leave calendar",
+        "Show who's on leave",
+        "Create leave widget",
+        "Verify upcoming leave shows"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "onboarding-001",
+      "category": "onboarding",
+      "priority": 1,
+      "description": "Multi-step onboarding flow",
+      "steps": [
+        "Create account step",
+        "Workspace name step",
+        "Leave policy basic step",
+        "Add employee step",
+        "Opening balance step",
+        "Verify complete flow works"
+      ],
+      "status": "pending"
+    }
+  ]
+}

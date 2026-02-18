@@ -1,0 +1,40 @@
+{
+  "project_name": "",
+  "description": "",
+  "features": [
+    {
+      "id": "feature-001",
+      "category": "core",
+      "description": "Basic project structure and dependencies",
+      "priority": "high",
+      "steps": [
+        "Set up project directory structure",
+        "Initialize package.json or equivalent",
+        "Install core dependencies",
+        "Create basic entry point file"
+      ],
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "feature-002",
+      "category": "core",
+      "description": "Development server runs without errors",
+      "priority": "high",
+      "steps": [
+        "Configure build tools",
+        "Start development server",
+        "Verify no console errors",
+        "Confirm server responds to requests"
+      ],
+      "passes": false,
+      "notes": ""
+    }
+  ],
+  "metadata": {
+    "created_at": "",
+    "last_updated": "",
+    "total_features": 2,
+    "completed_features": 0
+  }
+}
