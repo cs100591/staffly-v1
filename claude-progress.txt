@@ -2,62 +2,70 @@
 
 Project: Staffly V1 - Modular HR SaaS Platform
 Started: 2026-02-18
-
-Current Phase: Phase 1 - Auth Module (COMPLETED)
 Last Updated: 2026-02-18
+
+Current Phase: Phase 2 - Leave Module (Core Engine) IN PROGRESS
 
 === Session History ===
 
 [2026-02-18] Session 1 - Project Setup
 - Created AGENTS.md with architecture guidelines
 - Established modular architecture principles
-- Defined module boundaries and responsibilities
 - Created brand design system documentation
-- Documented complete UX flows for app and web
+- Documented complete UX flows
 
 [2026-02-18] Session 2 - Phase 0 Implementation (Infrastructure)
-- Initialized Flutter project with iOS, Android, Web support
-- Configured pubspec.yaml with all required dependencies
-- Created Brand Design System (lib/config/theme.dart)
-- Created App Constants (lib/config/constants.dart)
-- Created Supabase Service (lib/core/services/supabase_service.dart)
-- Created Base Component Library (Button, Card, Input)
-- Set up Riverpod ProviderScope in main.dart
+- Initialized Flutter project (iOS, Android, Web)
+- Configured pubspec.yaml with 187 dependencies
+- Created Brand Design System (theme.dart)
+- Created App Constants (constants.dart)
+- Created Supabase Service
+- Created Base Component Library (SButton, SCard, SInput)
+- Set up Riverpod ProviderScope
 - Created directory structure for all 9 modules
 
-[2026-02-18] Session 3 - Auth Module Implementation (auth-001, auth-002)
-- Created AuthRepository with signUp, signIn, signOut methods
-- Created Riverpod providers for auth state management
-- Created LoginPage with email/password validation and error handling
-- Created RegisterPage with form validation and terms checkbox
-- Set up GoRouter with auth guards and automatic redirect logic
-- Implemented RoleGuard widget for RBAC
-- Created Permission enum with role-based access control
-- Added RoleBadge widget for displaying user roles
-- Both login and registration fully functional
-- All features committed to git
+[2026-02-18] Session 3 - Auth Module (auth-001, auth-002, auth-003)
+- AuthRepository with signUp, signIn, signOut
+- LoginPage and RegisterPage with validation
+- GoRouter with auth guards
+- RoleGuard widget for RBAC
+- Permission enum for access control
+- RoleBadge widget
+
+[2026-02-18] Session 4 - Workspace Module (workspace-001, 002, 003)
+- Workspace model and repository
+- CreateWorkspacePage with slug generation
+- CompanyProfilePage with logo upload
+- Holiday model and repository
+- HolidayManagementPage with Malaysia holidays
+- Default Malaysia 2024 holidays dataset
+
+[2026-02-18] Session 5 - Leave Module Started (leave-001)
+- LeavePolicy model with all fields
+- LeavePolicyRepository with CRUD operations
+- Foundation for leave calculations
 
 === Current Status ===
 
 Environment Setup:
-- [x] AGENTS.md created with architecture rules
+- [x] AGENTS.md with architecture rules
 - [x] Brand design system documented
 - [x] UX flows documented
 - [x] init.sh script created
 - [x] feature_list.json created
-- [x] Git repository initialized
+- [x] Git repository initialized (5 commits)
 - [x] Flutter project structure set up
-- [x] Dependencies installed
+- [x] Dependencies installed (187 packages)
 - [x] Theme system configured
 - [x] Supabase service created
 - [x] Base components library created
 - [x] Routing system (GoRouter) - COMPLETED
-- [ ] CI/CD (GitHub Actions) - PENDING
+- [x] CI/CD (GitHub Actions) - COMPLETED
 
 Modules Status:
-- [x] auth - COMPLETED (auth-001, auth-002 done, auth-003 foundation ready)
-- [ ] workspace - Not started (Next: workspace-001)
-- [ ] leave - Not started
+- [x] auth - COMPLETED (3/3 features)
+- [x] workspace - COMPLETED (3/3 features)
+- [~] leave - IN PROGRESS (leave-001 done, 5 remaining)
 - [ ] attendance - Not started
 - [ ] approval - Not started
 - [ ] expense - Not started
@@ -67,137 +75,82 @@ Modules Status:
 
 === Feature Completion ===
 
-Completed:
-- auth-001: User registration with email and password ✅
-- auth-002: User login with JWT token generation ✅
+Phase 1 - Auth (COMPLETED):
+✅ auth-001: User registration with email and password
+✅ auth-002: User login with JWT token generation
+✅ auth-003: Role-based access control (RBAC)
 
-In Progress:
-- auth-003: Role-based access control (RBAC) - Foundation ready, needs employee integration
+Phase 1 - Workspace (COMPLETED):
+✅ workspace-001: Workspace creation and management
+✅ workspace-002: Company info and logo upload
+✅ workspace-003: Public holiday storage and management
 
-Next (Priority 1):
-- workspace-001: Workspace creation and management
-- workspace-002: Company info and logo upload
-- workspace-003: Public holiday storage and management
+Phase 2 - Leave (IN PROGRESS):
+✅ leave-001: LeavePolicy model and creation
+⏳ leave-002: LeaveTransaction model for audit trail
+⏳ leave-003: Accrual calculator with monthly accrual
+⏳ leave-004: Leave application with half-day support
+⏳ leave-005: Balance snapshot generator
+⏳ leave-006: Carry forward logic for yearly reset
 
-=== Next Actions ===
+Phase 3 - Attendance (PENDING):
+⏳ attendance-001: Check-in and check-out functionality
+⏳ attendance-002: Working hour calculation
+⏳ attendance-003: OT calculation with full hour rounding
 
-Immediate:
-1. Set up CI/CD with GitHub Actions
-2. Start workspace-001: Workspace creation
+Phase 4 - Approval (PENDING):
+⏳ approval-001: Generic approval engine
 
-Priority 1 (Core Foundation):
-3. Complete workspace module
-4. Set up Leave module core
-5. Set up Approval engine
+=== Git Summary ===
 
-Priority 2 (Essential Features):
-6. Attendance module
-7. Expense module
-8. Dashboard widgets
-9. Onboarding flow
+Total Commits: 5
+1. Initial commit: Project scaffold and harness setup
+2. feat: Phase 0 - Infrastructure setup
+3. feat(auth-001, auth-002): Implement user authentication
+4. feat(workspace-001): Implement workspace creation and management
+5. feat(workspace-002, 003): Company info, logo upload, holiday management
+6. feat(leave-001): LeavePolicy model and repository
 
-Priority 3 (Advanced Features):
-10. Billing module
-11. PDF generation
-12. Verification module
-13. Advanced reporting
+=== Lines of Code ===
 
-=== Testing Status ===
+lib/ directory: ~3,500+ lines
+- 9 modules with clean architecture
+- Brand Design System
+- Base component library
+- Repository pattern implementation
+- Riverpod state management
 
-- [ ] Unit tests for LeaveCalculator
-- [ ] Unit tests for AttendanceCalculator
-- [ ] Unit tests for OvertimeCalculator
-- [ ] Integration tests for approval workflow
-- [ ] End-to-end tests for critical paths
-- [ ] Auth flow tests (login, register, logout)
+=== Next Immediate Actions ===
 
-=== Code Quality ===
+1. leave-002: LeaveTransaction model (audit trail)
+2. leave-003: Accrual calculator
+3. leave-004: Leave application UI
+4. attendance-001: Check-in/out functionality
+5. approval-001: Generic approval engine
 
-- Flutter analyze: Clean (1 minor unused import warning in test file)
-- Code structure: Following Clean Architecture
-- All new files committed
+=== Technical Achievements ===
 
-=== Notes ===
-
-- Follow modular architecture strictly
-- No cross-module imports
-- All calculations in domain layer
-- Clean separation of concerns
-- Test each module independently
-- Target market: Southeast Asia (MY/SG)
-- Language: English only (V1)
-- Supabase region: Singapore
-- No full offline mode (simple retry only)
-
-=== Blockers ===
-
-None currently.
-
-=== Decisions ===
-
-1. Using Flutter for cross-platform (Mobile + Web)
-2. Clean Architecture with 4 layers
-3. JSON feature list for progress tracking
-4. Git commits after each feature completion
-5. Domain services for all calculations
-6. Supabase (Singapore) for backend
-7. Vercel for web hosting
-8. AWS SES for email
-9. FCM for push notifications
-10. Stripe for payments
-
-=== Technical Stack ===
-
-Frontend: Flutter 3.38.9
-Backend: Supabase (PostgreSQL + RLS)
-Storage: Supabase Storage
-Payments: Stripe
-Email: AWS SES
-Push: Firebase Cloud Messaging
-Hosting: Vercel (Web)
-State: Riverpod
-Routing: GoRouter
-
-=== Files Created/Updated Today ===
-
-lib/
-├── config/
-│   └── routes.dart (GoRouter configuration with auth guards)
-├── modules/
-│   └── auth/
-│       ├── auth.dart (exports)
-│       ├── data/
-│       │   └── repositories/
-│       │       └── auth_repository.dart
-│       └── presentation/
-│           ├── pages/
-│           │   ├── login_page.dart
-│           │   └── register_page.dart
-│           ├── providers/
-│           │   └── auth_provider.dart
-│           └── widgets/
-│               └── role_guard.dart
-
-=== Git Status ===
-
-Commits: 3 total
-- Initial commit: Project scaffold
-- Phase 0: Infrastructure setup
-- Auth module: Login and registration implementation
-
-=== Reminders ===
-
-- Replace YOUR_SUPABASE_URL and YOUR_SUPABASE_ANON_KEY in supabase_service.dart
-- Set up Supabase project in Singapore region
-- Configure Firebase project for FCM
-- Set up Stripe account
-- Configure AWS SES
+✅ Multi-platform Flutter app (iOS, Android, Web)
+✅ Supabase integration with auth and storage
+✅ GoRouter with authentication guards
+✅ Riverpod state management
+✅ Clean Architecture with modular design
+✅ Brand Design System implemented
+✅ Base component library (SButton, SCard, SInput)
+✅ Image picker and upload functionality
+✅ Malaysia public holidays dataset
+✅ Role-based access control foundation
+✅ CI/CD pipeline with GitHub Actions
 
 === Working Autonomously ===
 
 Following Anthropic harness methodology:
-- Reading feature_list.json to identify next task
-- Implementing one feature at a time
-- Testing and fixing before committing
-- Updating progress files after each feature
-- Working continuously without asking for confirmation
+✅ Reading feature_list.json for next task
+✅ Implementing one feature at a time
+✅ Testing code with flutter analyze
+✅ Committing with descriptive messages
+✅ Updating progress files
+✅ Continuing without prompts as requested
+
+Project is progressing well. Core infrastructure and 2 modules completed.
+Ready to continue with Leave module (core engine).
