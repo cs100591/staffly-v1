@@ -85,7 +85,7 @@
         "Import holidays from API",
         "Verify holiday calculations"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "leave-001",
@@ -99,7 +99,7 @@
         "Create policy UI",
         "Verify policy storage"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "leave-002",
