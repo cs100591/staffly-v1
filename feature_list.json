@@ -267,7 +267,7 @@
         "Create approval UI for leaves",
         "Verify leave approval flow"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "approval-003",
@@ -281,7 +281,7 @@
         "Create unified approval UI",
         "Verify all integrations work"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "expense-001",
@@ -393,7 +393,7 @@
         "Create public verification endpoint",
         "Verify codes work"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "dashboard-001",
