@@ -59,8 +59,9 @@ class AppColors {
 class AppTypography {
   AppTypography._();
 
-  // Font Family - Inter style (SF Pro alternative)
-  static const String fontFamily = 'Inter';
+  // Font Family - Using system default
+  // To use Inter, download fonts and uncomment in pubspec.yaml
+  static const String? fontFamily = null;
 
   // Hierarchy
   static const TextStyle h1 = TextStyle(
