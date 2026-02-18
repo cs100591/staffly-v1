@@ -3,7 +3,7 @@
 Project: Staffly V1 - Modular HR SaaS Platform
 Started: 2026-02-18
 
-Current Phase: Initialization
+Current Phase: Phase 0 - Infrastructure Setup
 Last Updated: 2026-02-18
 
 === Session History ===
@@ -15,16 +15,60 @@ Last Updated: 2026-02-18
 - Created brand design system documentation
 - Documented complete UX flows for app and web
 
+[2026-02-18] Session 2 - Phase 0 Implementation (Infrastructure)
+- Initialized Flutter project with iOS, Android, Web support
+- Configured pubspec.yaml with all required dependencies:
+  * State management: flutter_riverpod
+  * Backend: supabase_flutter
+  * Routing: go_router
+  * Firebase: firebase_messaging (FCM)
+  * Payment: flutter_stripe
+  * UI: fl_chart, table_calendar
+  * Utils: intl, image_picker, path_provider
+- Created Brand Design System (lib/config/theme.dart):
+  * Colors: Deep Navy (#1E2A38), Muted Green, Soft Amber, Muted Red
+  * Typography: Inter font family with hierarchy (H1-H4, Body, Caption)
+  * Spacing: 4px base unit system
+  * Border radius: 8px standard
+  * Shadows: Light only (no gradients, no neon)
+  * Complete ThemeData configuration
+- Created App Constants (lib/config/constants.dart):
+  * Route names
+  * Leave types (MY/SG focused)
+  * User roles
+  * Request statuses
+  * Subscription plans
+- Created Supabase Service (lib/core/services/supabase_service.dart):
+  * Singleton pattern
+  * Auth methods (signUp, signIn, signOut, resetPassword)
+  * Storage operations (upload, delete)
+  * Auth state listener
+  * Error handling
+  * Table extension helpers
+- Created Base Component Library:
+  * SButton: 5 types (primary, secondary, outline, ghost, danger), 3 sizes
+  * SCard: Standard, Compact, StatsCard variants
+  * SInput: Text, Password, Email, Multiline, Search, Dropdown
+- Set up Riverpod ProviderScope in main.dart
+- Created directory structure for all 9 modules
+- All 187 dependencies installed successfully
+
 === Current Status ===
 
 Environment Setup:
 - [x] AGENTS.md created with architecture rules
 - [x] Brand design system documented
 - [x] UX flows documented
-- [ ] init.sh script created
-- [ ] feature_list.json created
-- [ ] Git repository initialized
-- [ ] Flutter project structure set up
+- [x] init.sh script created
+- [x] feature_list.json created
+- [x] Git repository initialized
+- [x] Flutter project structure set up
+- [x] Dependencies installed
+- [x] Theme system configured
+- [x] Supabase service created
+- [x] Base components library created
+- [ ] Routing system (GoRouter) - PENDING
+- [ ] CI/CD (GitHub Actions) - PENDING
 
 Modules Status:
 - [ ] auth - Not started
@@ -39,24 +83,28 @@ Modules Status:
 
 === Next Actions ===
 
+Immediate (Complete Phase 0):
+1. Configure GoRouter routing system
+2. Set up GitHub Actions CI/CD
+3. Create splash/loading screens
+
 Priority 1 (Core Foundation):
-1. Initialize Flutter project structure
-2. Set up auth module (login, registration, RBAC)
-3. Set up workspace module (creation, settings)
-4. Set up leave module core (policy, transactions, calculator)
-5. Set up approval engine
+4. Set up Auth module (login, registration)
+5. Set up Workspace module (creation, settings)
+6. Set up Leave module core
+7. Set up Approval engine
 
 Priority 2 (Essential Features):
-6. Attendance module (check-in/out, OT calculation)
-7. Expense module (submission, receipt upload)
-8. Dashboard widgets
-9. Onboarding flow
+8. Attendance module
+9. Expense module
+10. Dashboard widgets
+11. Onboarding flow
 
 Priority 3 (Advanced Features):
-10. Billing module (Stripe integration)
-11. PDF generation
-12. Verification module
-13. Advanced reporting
+12. Billing module
+13. PDF generation
+14. Verification module
+15. Advanced reporting
 
 === Testing Status ===
 
@@ -73,6 +121,10 @@ Priority 3 (Advanced Features):
 - All calculations in domain layer
 - Clean separation of concerns
 - Test each module independently
+- Target market: Southeast Asia (MY/SG)
+- Language: English only (V1)
+- Supabase region: Singapore
+- No full offline mode (simple retry only)
 
 === Blockers ===
 
@@ -85,3 +137,52 @@ None currently.
 3. JSON feature list for progress tracking
 4. Git commits after each feature completion
 5. Domain services for all calculations
+6. Supabase (Singapore) for backend
+7. Vercel for web hosting
+8. AWS SES for email
+9. FCM for push notifications
+10. Stripe for payments
+
+=== Technical Stack ===
+
+Frontend: Flutter 3.38.9
+Backend: Supabase (PostgreSQL + RLS)
+Storage: Supabase Storage
+Payments: Stripe
+Email: AWS SES
+Push: Firebase Cloud Messaging
+Hosting: Vercel (Web)
+State: Riverpod
+Routing: GoRouter
+
+=== Files Created Today ===
+
+lib/
+├── main.dart (updated)
+├── app.dart (new)
+├── config/
+│   ├── theme.dart (Brand Design System)
+│   └── constants.dart (App constants)
+├── core/
+│   └── services/
+│       └── supabase_service.dart (Supabase client)
+├── modules/
+│   └── [all 9 modules with subdirectories]
+└── shared/
+    └── widgets/
+        ├── widgets.dart (exports)
+        ├── s_button.dart (Button component)
+        ├── s_card.dart (Card component)
+        └── s_input.dart (Input component)
+
+=== Git Status ===
+
+Ready to commit Phase 0 progress.
+
+=== Reminders ===
+
+- Replace YOUR_SUPABASE_URL and YOUR_SUPABASE_ANON_KEY in supabase_service.dart
+- Set up Supabase project in Singapore region
+- Configure Firebase project for FCM
+- Set up Stripe account
+- Configure AWS SES
