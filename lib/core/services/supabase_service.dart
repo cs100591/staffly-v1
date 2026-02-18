@@ -29,6 +29,15 @@ class SupabaseService {
   Future<void> initialize() async {
     if (_initialized) return;
 
+    // Skip initialization if credentials are not set (development mode)
+    if (SupabaseConfig.supabaseUrl == 'YOUR_SUPABASE_URL' ||
+        SupabaseConfig.supabaseAnonKey == 'YOUR_SUPABASE_ANON_KEY') {
+      if (kDebugMode) {
+        print('Supabase: Skipping initialization - credentials not configured');
+      }
+      return;
+    }
+
     try {
       await Supabase.initialize(
         url: SupabaseConfig.supabaseUrl,
@@ -42,7 +51,10 @@ class SupabaseService {
       // Set up auth state listener
       _setupAuthListener();
     } catch (e) {
-      throw Exception('Failed to initialize Supabase: $e');
+      if (kDebugMode) {
+        print('Supabase: Failed to initialize - $e');
+      }
+      // Don't throw in debug mode - allow app to run without backend
     }
   }
 
