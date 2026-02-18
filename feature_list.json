@@ -183,7 +183,7 @@
         "Handle same-day restrictions",
         "Verify time recording works"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "attendance-002",
@@ -197,7 +197,7 @@
         "Write unit tests",
         "Verify hour calculations"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "attendance-003",
@@ -211,7 +211,7 @@
         "Write unit tests",
         "Verify OT calculations"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "attendance-004",
@@ -225,7 +225,7 @@
         "Write unit tests",
         "Verify day detection"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "attendance-005",
@@ -239,7 +239,7 @@
         "Update attendance records",
         "Verify adjustment flow"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "approval-001",
@@ -253,7 +253,7 @@
         "Handle approve/reject actions",
         "Verify generic approval works"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "approval-002",
