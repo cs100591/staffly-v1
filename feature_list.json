@@ -253,7 +253,7 @@
         "Handle approve/reject actions",
         "Verify generic approval works"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "approval-002",
@@ -295,7 +295,7 @@
         "Submit to approval",
         "Verify submission works"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "expense-002",
