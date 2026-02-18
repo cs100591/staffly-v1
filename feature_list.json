@@ -15,7 +15,7 @@
         "Send verification email",
         "Verify user can register successfully"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "auth-002",
@@ -29,7 +29,7 @@
         "Store tokens securely",
         "Verify successful login flow"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "auth-003",
@@ -43,7 +43,7 @@
         "Add role assignment UI",
         "Verify role restrictions work"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "workspace-001",
