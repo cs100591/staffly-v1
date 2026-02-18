@@ -295,7 +295,7 @@
         "Submit to approval",
         "Verify submission works"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "expense-002",
@@ -309,7 +309,7 @@
         "Display receipt thumbnails",
         "Verify upload flow"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "billing-001",
@@ -407,7 +407,7 @@
         "Add quick action buttons",
         "Verify data displays correctly"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "dashboard-002",
