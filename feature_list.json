@@ -407,7 +407,7 @@
         "Add quick action buttons",
         "Verify data displays correctly"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "dashboard-002",
@@ -421,7 +421,7 @@
         "Create attendance widget",
         "Verify data accuracy"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "dashboard-003",
@@ -435,7 +435,7 @@
         "Create leave widget",
         "Verify upcoming leave shows"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "onboarding-001",
@@ -450,7 +450,7 @@
         "Opening balance step",
         "Verify complete flow works"
       ],
-      "status": "pending"
+      "status": "in_progress"
     }
   ]
 }
