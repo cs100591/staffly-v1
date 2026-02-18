@@ -365,7 +365,7 @@
         "Generate PDF files",
         "Verify PDF output"
       ],
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "id": "pdf-002",
@@ -379,7 +379,7 @@
         "Create verification endpoint",
         "Verify signatures work"
       ],
-      "status": "pending"
+      "status": "completed"
     },
     {
       "id": "verification-001",
@@ -393,7 +393,7 @@
         "Create public verification endpoint",
         "Verify codes work"
       ],
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "id": "dashboard-001",
